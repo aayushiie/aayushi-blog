@@ -2,6 +2,28 @@ import { client } from '../../../tina/__generated__/client'
 import Navbar from '@/app/components/Navbar';
 import Link from 'next/link';
 
+export async function generateStaticParams() {
+    try {
+        const posts = await client.queries.postConnection({
+            sort: "date"
+        });
+
+        const allTags = new Set();
+        posts.data.postConnection.edges.forEach(post => {
+            if (post.node.tag) {
+                post.node.tag.forEach(tag => allTags.add(tag));
+            }
+        });
+
+        return Array.from(allTags).map(tag => ({
+            tag: encodeURIComponent(tag)
+        }));
+    } catch (error) {
+        console.error('Error generating static params for tags:', error);
+        return [];
+    }
+}
+
 export default async function TagPage({ params }) {
     const { tag } = params;
 
