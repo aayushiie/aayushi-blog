@@ -1,0 +1,8 @@
+---
+title: New post
+date: 2025-06-02T18:30:00.000Z
+tag:
+  - technical
+---
+
+sdflamvljfasdkaf

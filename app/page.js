@@ -1,6 +1,5 @@
 import Header from "./components/Header";
 import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
 import HomePosts from "./components/HomePosts";
 
 export default function Home() {
@@ -8,8 +7,8 @@ export default function Home() {
     <>
       <Header/>
       <Navbar/>
+      <div className='border w-full border-white m-6'></div>
       <HomePosts/>
-      <Footer/>
     </>
   );
 }

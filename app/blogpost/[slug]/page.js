@@ -1,5 +1,7 @@
-import { client } from "../../../tina/__generated__/client" 
-import { TinaMarkdown } from "tinacms/dist/rich-text" // Add this import
+import { client } from "../../../tina/__generated__/client"
+import { TinaMarkdown } from "tinacms/dist/rich-text"
+import Link from "next/link"
+import Navbar from "@/app/components/Navbar"
 
 export async function generateStaticParams() {
     const posts = await client.queries.postConnection()
@@ -15,10 +17,29 @@ export default async function BlogPost({ params }) {
     })
     return (
         <div>
-            <h1>{post.data.post.title}</h1>
-            <div>{post.data.post.date}</div>
-            <div>{post.data.post.tag?.join(", ")}</div>
-            <TinaMarkdown content={post.data.post.body} /> {/* Fixed this line */}
+            <Navbar />
+            <div className='border w-full border-white m-6'></div>
+            <div className="my-6">
+                <h1 className="text-3xl">{post.data.post.title}</h1>
+                <p className="text-sm my-1 text-gray-400 italic">
+                    &gt;&gt;{new Date(post.data.post.date).toLocaleDateString('en-US', {
+                        year: 'numeric',
+                        month: 'long',
+                        day: 'numeric'
+                    })}&lt;&lt;
+                </p>
+                <p className="text-sm text-gray-400">
+                    #{post.data.post.tag?.map((tag, index) => (
+                        <span key={tag}>
+                            <Link href={`/tag/${encodeURIComponent(tag)}`}>
+                                {tag}
+                            </Link>
+                            {index < post.data.post.tag.length - 1 && " #"}
+                        </span>
+                    ))}
+                </p>
+            </div>
+            <TinaMarkdown content={post.data.post.body} />
         </div>
     )
 }

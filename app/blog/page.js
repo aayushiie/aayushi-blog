@@ -1,7 +1,8 @@
 import { client } from "../../tina/__generated__/client"
+import Navbar from "../components/Navbar"
+import Link from "next/link"
 
 export default async function Blog() {
-  // Fetch data directly in the component
   const posts = await client.queries.postConnection({
     sort: "date"
   })
@@ -10,17 +11,37 @@ export default async function Blog() {
 
   return (
     <div>
-      <h1>All Blog Posts</h1>
-      {allPosts?.map((post) => (
-        <div key={post.node._sys.filename}>
-          <h2>{post.node.title}</h2>
-          <p>{post.node.date}</p>
-          <p>Tags: {post.node.tag?.join(", ")}</p>
-          <a href={`/blogpost/${post.node._sys.filename}`}>
-            Read full post
-          </a>
-        </div>
-      )) || <div>No posts found</div>}
+      <Navbar />
+      <div className='border w-full border-white m-6'></div>
+      <h1 className="text-gray-500 font-bold text-xl flex justify-center m-6">All Posts</h1>
+      <div className="flex flex-col gap-6">
+        {allPosts?.map((post) => (
+          <div key={post.node._sys.filename}>
+            <Link
+              href={`/blogpost/${post.node._sys.filename}`}
+              className='text-2xl'>
+              {post.node.title}
+            </Link>
+            <p className="text-sm my-1 text-gray-400 italic">
+              &gt;&gt;{new Date(post.node.date).toLocaleDateString('en-US', {
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+              })}&lt;&lt;
+            </p>
+            <p className="text-sm text-gray-400">
+              #{post.node.tag?.map((tag, index) => (
+                <span key={tag}>
+                  <Link href={`/tag/${encodeURIComponent(tag)}`}>
+                    {tag}
+                  </Link>
+                  {index < post.node.tag.length - 1 && " #"}
+                </span>
+              ))}
+            </p>
+          </div>
+        )) || <div>No posts found</div>}
+      </div>
     </div>
   )
 }

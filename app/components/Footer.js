@@ -1,24 +1,36 @@
 import React from 'react'
+import { client } from '../../tina/__generated__/client'
 
-const Footer = () => {
+const Footer = async () => {
   const date = new Date()
+  
+  const posts = await client.queries.postConnection()
+  
+  const allTags = posts.data.postConnection.edges
+    .flatMap(post => post.node.tag || []) 
+    .filter((tag, index, array) => array.indexOf(tag) === index) 
+    .sort() 
+
   return (
     <div>
       <footer>
-        <div className='border w-[50vw] border-white h-2'></div>
-        <div>
-          <div>View posts by tag</div>
-          <div>
-            <button>#technical</button>
-            <button>#personal</button>
-            <button>#learning</button>
-            <button>#work</button>
-            <button>#musing</button>
-            <button>#advice</button>
-            <button>#events</button>
+        <div className='border w-full border-white m-6'></div>
+        <div className='flex flex-col items-center gap-3'>
+          <div className='text-lg text-gray-500 font-bold'>View posts by tag</div>
+          <div className='text-sm flex gap-2 flex-wrap justify-center'>
+            {allTags.map(tag => (
+              <a 
+                key={tag}
+                href={`/tag/${encodeURIComponent(tag)}`}
+              >
+                #{tag}
+              </a>
+            ))}
+          </div>
+          <div className='text-sm'>
+            &copy; {date.getFullYear()} Aayushi Singh &lt;3
           </div>
         </div>
-        <div>&copy; {date.getFullYear()} Aayushi Singh &lt;3</div>
       </footer>
     </div>
   )

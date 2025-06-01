@@ -1,5 +1,6 @@
 import "../style/globals.css";
 import "../style/fonts.css"
+import Footer from "./components/Footer";
 
 export const metadata = {
   title: "aayushiie",
@@ -11,6 +12,7 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body>
         {children}
+        <Footer />
       </body>
     </html>
   );
