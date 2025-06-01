@@ -3,11 +3,12 @@ import { defineConfig } from "tinacms";
 const branch =
 process.env.NEXT_PUBLIC_TINA_BRANCH ||
 process.env.NEXT_PUBLIC_VERCEL_GIT_COMMIT_REF ||
-process.env.HEAD 
+process.env.HEAD ||
+'main';
 
 
 export default defineConfig({
-  branch: process.env.NEXT_PUBLIC_TINA_BRANCH || "main",
+  branch,
   clientId: process.env.NEXT_PUBLIC_TINA_CLIENT_ID,
   token: process.env.TINA_TOKEN,
 
@@ -57,12 +58,11 @@ export default defineConfig({
       },
     ],
   },
-  search: {
+   search: {
     tina: {
       indexerToken: process.env.NEXT_PUBLIC_TINA_SEARCH_TOKEN,
-      stopwordLanguages: ['eng'],
+      stopwordLanguages: ['eng', 'fra'],
+      tokenSplitRegex: '/[p{L}d_]+/',
     },
-    indexBatchSize: 100,
-    maxSearchIndexFieldLength: 100,
   },
 });
