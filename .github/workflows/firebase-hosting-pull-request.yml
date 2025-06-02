@@ -17,5 +17,5 @@ jobs:
       - uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
-          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_AAYUSHIIE_BLOG }}
-          projectId: aayushiie-blog
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_AAYUSHIIEBLOG }}
+          projectId: aayushiieblog
