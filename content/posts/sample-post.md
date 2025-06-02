@@ -1,0 +1,8 @@
+---
+title: sample post
+date: 2025-05-13T18:30:00.000Z
+tag:
+  - technical
+---
+
+sample content
