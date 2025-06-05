@@ -7,7 +7,7 @@ const page = () => {
     <>
       <Header />
       <Navbar />
-      <div className='border w-full md:border-white md:m-6 m-0 border-gray-600'></div>
+      <div className='border w-full md:border-white md:m-6 mx-0 my-6 border-gray-600'></div>
       <div>
         <p>if there's anything i've accomplished in this life then that's textual blabbering.</p>
         <p>i study computer science, love poetry, and enjoy writing, solving cryptic crosswords, crocheting, animating, and reading in my free time. i like making software, developing websites, coding pg-13 games, and struggling with everything else.</p>

@@ -41,7 +41,7 @@ export default async function TagPage({ params }) {
     return (
         <>
             <Navbar />
-            <div className='border w-full border-white m-6'></div>
+            <div className='border w-full md:border-white md:m-6 mx-0 my-6 border-gray-600'></div>
             <h2 className="text-gray-500 font-bold text-xl flex justify-center m-6">Posts tagged with "{decodeURIComponent(tag)}"</h2>
             <div className="flex flex-col gap-6">
                 {filteredPosts.length > 0 ? (

@@ -14,7 +14,7 @@ export default async function HomePosts() {
     <>
       <div
         className="text-gray-500 font-bold text-xl flex justify-center m-6">
-        Read my most recent posts
+        Read most recent posts
       </div>
       <div className="flex flex-col gap-6">
         {recentPosts?.map((post) => (

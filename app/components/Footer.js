@@ -14,7 +14,7 @@ const Footer = async () => {
   return (
     <div>
       <footer>
-        <div className='border w-full md:border-white md:m-6 m-0 border-gray-600'></div>
+        <div className='border w-full md:border-white md:m-6 mx-0 my-6 border-gray-600'></div>
         <div className='flex flex-col items-center gap-3'>
           <div className='text-lg text-gray-500 font-bold'>View posts by tag</div>
           <div className='text-sm flex gap-2 flex-wrap justify-center'>
