@@ -7,7 +7,7 @@ export default function Home() {
     <>
       <Header/>
       <Navbar/>
-      <div className='border w-full border-white m-6'></div>
+      <div className='border w-full md:border-white md:m-6 m-0 border-gray-600'></div>
       <HomePosts/>
     </>
   );

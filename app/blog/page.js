@@ -12,7 +12,7 @@ export default async function Blog() {
   return (
     <div>
       <Navbar />
-      <div className='border w-full border-white m-6'></div>
+      <div className='border w-full md:border-white md:m-6 m-0 border-gray-600'></div>
       <h1 className="text-gray-500 font-bold text-xl flex justify-center m-6">All Posts</h1>
       <div className="flex flex-col gap-6">
         {allPosts?.map((post) => (
