@@ -13,9 +13,9 @@ nextjs-portal {
 	--headingorange: #F59300;
 }
 
-::selection{
+/* ::selection{
   background-color: #000000;
-}
+} */
 
 html,
 body {
