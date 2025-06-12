@@ -19,8 +19,4 @@ And no, I don’t think the solution is grinding harder to carve your life into 
 
 I wish I had the perfect answer to *how to do it all.* But I’m struggling just as much as the next person. Some days I manage to find rhythm. Other days I just float. And that’s okay.
 
-All we can do is try — consistently, gently, honestly.
-
-And remember what Mama Oprah said:
-
-*“You can have it all. Just not all at once.”*
+All we can do is try — consistently, gently, and honestly. And remember what Mama Oprah said: *“You can have it all. Just not all at once.”*
