@@ -54,7 +54,7 @@ export default async function BlogPost({ params }) {
   [&_ol]:list-decimal [&_ol]:ml-6 [&_ol>li]:mb-2
   [&_blockquote]:border-l-4 [&_blockquote]:border-gray-400 [&_blockquote]:pl-4 [&_blockquote]:italic [&_blockquote]:text-gray-600 [&_blockquote]:my-6
   [&_code]:text-sm [&_code]:px-1.5 [&_code]:py-1 [&_code]:rounded [&_code]:font-mono
-  [&_pre]:bg-gray-900 [&_pre]:text-white [&_pre]:text-sm [&_pre]:p-4 [&_pre]:rounded-lg [&_pre]:overflow-x-auto [&_pre]:my-6
+  [&_pre]:bg-black [&_pre]:text-white [&_pre]:text-sm [&_pre]:p-4 [&_pre]:rounded-lg [&_pre]:overflow-x-auto [&_pre]:my-6
   [&_img]:my-6 [&_img]:rounded-lg [&_img]:shadow-md
 ">
   <TinaMarkdown content={post.data.post.body} />
