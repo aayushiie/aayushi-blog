@@ -38,7 +38,7 @@ code {
 
 a{
 	text-decoration: underline;
-	text-decoration-color: var(--headingblue);
+	text-decoration-color: #05df72;
 	text-decoration-thickness: 2px;
 }
 
