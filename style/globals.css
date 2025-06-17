@@ -38,11 +38,11 @@ code {
 
 a{
 	text-decoration: underline;
-	text-decoration-color: var(--headingorange);
+	text-decoration-color: var(--headingblue);
 	text-decoration-thickness: 2px;
 }
 
 a:hover{
 	font-weight: 600;
-	text-decoration-color: var(--headingblue);
+	text-decoration-color: var(--headingorange);
 }
