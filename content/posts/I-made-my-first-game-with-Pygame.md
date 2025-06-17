@@ -16,7 +16,7 @@ Space Invaders is my first game that I developed with Pygame. It's the classic s
 
 This is the link to my [GitHub repo](https://github.com/aayushiie/space-invaders/tree/main) for the game. All the steps are already available in the README file. I also made a guide explaining every line of code (which I wrote as I was learning).
 
-You can also uncomment a line to let the game end, instead of running forever.
+You can also uncomment these lines to let the game end, instead of running forever.
 
 ```python
 # remove comment from this block
