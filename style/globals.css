@@ -47,4 +47,5 @@ a:hover{
 	text-decoration: underline;
 	text-decoration-thickness: 2px;
 	text-decoration-color: var(--headingorange);
+	transition: all 200ms ease-in-out;
 }
