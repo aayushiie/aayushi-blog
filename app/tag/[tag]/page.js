@@ -49,7 +49,7 @@ export default async function TagPage({ params }) {
                         <div key={post.node._sys.filename}>
                             <Link
                                 href={`/blogpost/${post.node._sys.filename}`}
-                                className='text-2xl'>
+                                className='text-2xl font-semibold'>
                                 {post.node.title}
                             </Link>
                             <p className="text-sm my-1 text-gray-400 italic">
