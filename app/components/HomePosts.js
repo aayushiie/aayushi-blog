@@ -21,7 +21,7 @@ export default async function HomePosts() {
           <div key={post.node._sys.filename}>
             <Link
               href={`/blogpost/${post.node._sys.filename}`}
-              className='text-xl'>
+              className='text-xl font-semibold'>
               {post.node.title}
             </Link>
             <p className="text-sm my-1 text-gray-400 italic">
