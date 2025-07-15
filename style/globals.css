@@ -37,9 +37,9 @@ code {
 }
 
 a{
-	text-decoration: underline;
-	text-decoration-color: #05df72;
-	text-decoration-thickness: 2px;
+	text-decoration: none;
+/* 	text-decoration-color: #05df72;
+	text-decoration-thickness: 2px; */
 }
 
 a:hover{
