@@ -22,7 +22,7 @@ export default async function BlogPost({ params }) {
       <div className="border w-full md:border-white md:m-6 mx-0 my-6 border-gray-600"></div>
       
       <div className="my-6">
-        <h1 className="text-3xl">{post.data.post.title}</h1>
+        <h1 className="text-3xl font-semibold no-underline">{post.data.post.title}</h1>
         <p className="text-sm my-1 text-gray-400 italic">
           &gt;&gt;
           {new Date(post.data.post.date).toLocaleDateString("en-US", {
