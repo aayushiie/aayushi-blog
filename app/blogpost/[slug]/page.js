@@ -61,6 +61,7 @@ export default async function BlogPost({ params }) {
         [&_pre_code]:[--kw-color:#ff7b72]
         [&_pre_code]:[--str-color:#a5d6ff]
         [&_pre_code]:[--com-color:#8b949e]
+        [&_pre]:bg-[#06080a]
         "
       >
         <TinaMarkdown content={post.data.post.body} />
