@@ -54,8 +54,8 @@ export default async function BlogPost({ params }) {
         [&_ul]:list-disc [&_ul]:ml-6 [&_ul>li]:mb-2
         [&_ol]:list-decimal [&_ol]:ml-6 [&_ol>li]:mb-2
         [&_blockquote]:border-l-4 [&_blockquote]:border-gray-400 [&_blockquote]:pl-4 [&_blockquote]:italic [&_blockquote]:text-gray-600 [&_blockquote]:my-6
-        [&_code]:text-sm [&_code]:px-1.5 [&_code]:py-1 [&_code]:rounded [&_code]:font-mono [&_code]:bg-gray-800 [&_code]:text-green-400
-        [&_pre]:bg-[#0d1117] [&_pre]:text-sm [&_pre]:p-4 [&_pre]:rounded-lg [&_pre]:overflow-x-auto [&_pre]:my-6 [&_pre]:font-mono
+        [&_code]:text-sm [&_code]:px-1.5 [&_code]:py-1 [&_code]:rounded [&_code]:font-mono [&_code]:text-green-400
+        [&_pre]:text-sm [&_pre]:p-4 [&_pre]:rounded-lg [&_pre]:overflow-x-auto [&_pre]:my-6 [&_pre]:font-mono
         [&_pre_code]:text-gray-200
         [&_pre_code]:[color:inherit]
         [&_pre_code]:[--kw-color:#ff7b72]
