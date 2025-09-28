@@ -1,6 +1,6 @@
 ---
 title: so i started a magazine
-date: 2025-09-27T18:30:00.000Z
+date: 2025-09-28T18:30:00.000Z
 tag:
   - personal
 ---
