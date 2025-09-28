@@ -64,6 +64,7 @@ export default async function BlogPost({ params }) {
     [&_pre]:bg-[#06080a]
     [&_em]:italic [&_i]:italic
     [&_strong]:font-bold [&_b]:font-bold
+    [&_a]:underline [&_a]:underline-offset-4 [&_a]:decoration-[#F59300] [&_a]:decoration-2
   "
 >
 
