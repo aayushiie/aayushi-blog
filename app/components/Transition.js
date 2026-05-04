@@ -1,5 +1,5 @@
 "use client"
-import { useRouter } from 'next/router';
+import { usePathname } from 'next/navigation'; 
 import { Fragment } from 'react';
 import { Transition as ReactTransition } from 'react-transition-group';
 import { gsap } from 'gsap';
@@ -23,21 +23,20 @@ const getAnimationStyles = (state) => {
 };
 
 export default function Transition({ children }) {
-  const router = useRouter();
+  const pathname = usePathname(); 
 
   return (
     <Fragment>
       {routes.map((route) => (
         <ReactTransition
           key={route}
-          in={router.asPath === route}
+          in={pathname === route} 
           timeout={timeout}
           unmountOnExit
           onEnter={(node) => {
             gsap.set(node, getAnimationStyles('entering'));
           }}
           onEntering={(node) => {
-            // Animate in
             gsap.to(node, {
               duration: timeout / 1000,
               ...getAnimationStyles('entered'),
@@ -45,7 +44,6 @@ export default function Transition({ children }) {
             });
           }}
           onExit={(node) => {
-            // Animate out
             gsap.to(node, {
               duration: timeout / 1000,
               ...getAnimationStyles('exiting'),
