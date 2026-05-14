@@ -6,7 +6,7 @@ tag:
   - fragments
 ---
 
-Spirals present the idea of never truly moving away from yourself. *"Do Not Go Gentle into That Good Night" *by Dylan Thomas is a monumental poem from the writer's career. It may seem declarative at first, encouraging readers to resist death, *"rage against dying"*, and fight for one's life. But both structurally and emotionally, the poem behaves like a spiral.
+Spirals present the idea of never truly moving away from yourself. *"Do Not Go Gentle into That Good Night"* by Dylan Thomas is a monumental poem from the writer's career. It may seem declarative at first, encouraging readers to resist death, *"rage against dying"*, and fight for one's life. But both structurally and emotionally, the poem behaves like a spiral.
 
 There are two lines that keep returning, *"Do not go gentle into that good night"* and *"Rage, rage against the dying of the light."* Each repetition has the same emotional centre but it evolves to refer to different people every time. It first talks about wise men, moving to good men, wild men, grave men, and finally the poet's father. So the poem is evolving its people but all of them remain haunted by the same origin. With the poet finally addressing his father, it feels like it narrowed inwards from a distant reference point ("wise men"), behaving like a spiral tightening inward.
 
