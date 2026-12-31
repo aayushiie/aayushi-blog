@@ -9,7 +9,7 @@ export default async function Blog() {
   })
 
   const allPosts = [...(posts.data.postConnection.edges ?? [])]
-    .sort((a, b) => new Date(b.node.date) - new Date(a.node.date)) // ✅ newest first
+    .sort((a, b) => new Date(b.node.date) - new Date(a.node.date)) 
 
   return (
     <div>
@@ -27,11 +27,11 @@ export default async function Blog() {
                   {post.node.title}
                 </Link>
                 <p className="text-sm my-1 text-gray-400 italic">
-                  &gt;&gt;{new Date(post.node.date).toLocaleDateString('en-US', {
+                 {new Date(post.node.date).toLocaleDateString('en-US', {
                     year: 'numeric',
                     month: 'long',
                     day: 'numeric'
-                  })}&lt;&lt;
+                  })}
                 </p>
                 <p className="text-sm text-gray-400">
                   #{post.node.tag?.map((tag, index) => (
