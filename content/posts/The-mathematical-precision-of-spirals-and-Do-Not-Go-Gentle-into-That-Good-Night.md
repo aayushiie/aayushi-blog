@@ -3,7 +3,6 @@ title: The mathematical precision of spirals and Do Not Go Gentle into That Good
 date: 2026-05-13T18:30:00.000Z
 tag:
   - review
-  - fragments
 ---
 
 Spirals present the idea of never truly moving away from yourself. *"Do Not Go Gentle into That Good Night"* by Dylan Thomas is a monumental poem from the writer's career. It may seem declarative at first, encouraging readers to resist death, *"rage against dying"*, and fight for one's life. But both structurally and emotionally, the poem behaves like a spiral.
