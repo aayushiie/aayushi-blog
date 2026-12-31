@@ -24,13 +24,11 @@ export default async function BlogPost({ params }) {
       <div className="my-6">
         <h1 className="text-3xl font-semibold">{post.data.post.title}</h1>
         <p className="text-sm my-1 text-gray-400 italic">
-          &gt;&gt;
           {new Date(post.data.post.date).toLocaleDateString("en-US", {
             year: "numeric",
             month: "long",
             day: "numeric",
           })}
-          &lt;&lt;
         </p>
         <p className="text-sm text-gray-400">
           #
