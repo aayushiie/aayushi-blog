@@ -1,5 +1,6 @@
 ---
 title: Did I really just hate a Spielberg film?
+date: 2026-12-31T18:30:00.000Z
 tag:
   - review
 ---
