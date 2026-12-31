@@ -2,7 +2,7 @@
 title: Learning to code when AI is the new competitor
 date: 2025-07-02T18:30:00.000Z
 tag:
-  - fragments
+  - personal
 ---
 
 You’ve probably heard about “vibe coding” by now. But the bigger question looming over many of us is: Should we even bother learning to code in this incredible age of AI models that can generate in minutes what might take us weeks?
