@@ -3,7 +3,6 @@ title: I made my first game with Pygame
 date: 2025-06-05T18:30:00.000Z
 tag:
   - technical
-  - learning
 ---
 
 (This is a disclaimer for all the real game developers: I'm not a gaming person, and I don't use Godot or Unity. I only make games that I enjoy playing and use modules like Pure CSS and Pygame.)
